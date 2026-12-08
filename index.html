@@ -28,7 +28,7 @@
     />
     <meta
       property="og:image"
-      content="https://andrew-mendes.github.io/assets/AndrewPhoto.jpg"
+      content="https://andrew-mendes.github.io/assets/og-preview.jpg"
     />
 
     <!-- Twitter / X -->
@@ -41,7 +41,7 @@
     />
     <meta
       name="twitter:image"
-      content="https://andrew-mendes.github.io/assets/AndrewPhoto.jpg"
+      content="https://andrew-mendes.github.io/assets/og-preview.jpg"
     />
 
     <style>
@@ -198,42 +198,52 @@
       </header>
 
       <!-- Profile / Bio Header -->
-      <section class="flex flex-col items-center text-center mb-8">
-        <div class="relative w-28 h-28 mb-4">
-          <div
-            class="w-full h-full rounded-full bg-gradient-to-tr from-brand-crimson via-brand-tangerine to-brand-sage p-[3px] shadow-lg"
-          >
+      <section class="flex flex-col items-center mb-8">
+        <div
+          class="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-5 text-center sm:text-left mb-4"
+        >
+          <!-- Avatar -->
+          <div class="relative w-24 h-24 sm:w-28 sm:h-28 shrink-0">
             <div
-              class="w-full h-full rounded-full bg-brand-canvas overflow-hidden flex items-center justify-center"
+              class="w-full h-full rounded-full bg-gradient-to-tr from-brand-crimson via-brand-tangerine to-brand-sage p-[3px] shadow-lg"
             >
-              <img
-                src="assets/AndrewPhoto.jpg"
-                alt="Andrew Mendes"
-                class="w-full h-full object-cover"
-                onerror="
-                  this.style.display = 'none';
-                  this.nextElementSibling.style.display = 'flex';
-                "
-              />
-              <span
-                class="w-full h-full hidden items-center justify-center text-3xl font-bold text-brand-cream bg-brand-canvas"
-                >AM</span
+              <div
+                class="w-full h-full rounded-full bg-brand-canvas overflow-hidden flex items-center justify-center"
               >
+                <img
+                  src="assets/Profile.png"
+                  alt="Andrew Mendes"
+                  class="w-full h-full object-cover"
+                  onerror="
+                    this.style.display = 'none';
+                    this.nextElementSibling.style.display = 'flex';
+                  "
+                />
+                <span
+                  class="w-full h-full hidden items-center justify-center text-3xl font-bold text-brand-cream bg-brand-canvas"
+                  >AM</span
+                >
+              </div>
             </div>
           </div>
+
+          <!-- Name & Subtitle -->
+          <div class="flex flex-col items-center sm:items-start">
+            <h1
+              class="text-2xl sm:text-3xl tracking-tight text-brand-cream mb-1.5"
+            >
+              Andrew Mendes
+            </h1>
+
+            <p
+              id="bioSubtitle"
+              class="text-xs sm:text-sm font-normal text-brand-cream/80 max-w-md leading-relaxed"
+            >
+              Lápis, pixels, tintas, código, pele, polígonos, um violão e uma
+              impressora 3D. Não necessariamente nessa ordem.
+            </p>
+          </div>
         </div>
-
-        <h1 class="text-2xl sm:text-3xl tracking-tight text-brand-cream mb-2">
-          Andrew Mendes
-        </h1>
-
-        <p
-          id="bioSubtitle"
-          class="text-xs sm:text-sm font-normal text-brand-cream/80 max-w-md leading-relaxed px-2 mb-4"
-        >
-          Lápis, pixels, tintas, código, pele, polígonos, um violão e uma
-          impressora 3D. Não necessariamente nessa ordem.
-        </p>
 
         <!-- Social Media Links -->
         <div class="flex items-center justify-center gap-3 mt-1">
